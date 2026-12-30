@@ -1,0 +1,21 @@
+<!DOCTYPE html><html><head><title>BrightPath Academy</title><link rel="stylesheet" href="style.css"></head><body>
+<header><h1>🎓 BrightPath Academy</h1><p>AI by Gemini • Secure by JWT • Human Decides • Docker Ready</p></header>
+<div class="container">
+<div class="card"><h2>1. Apply Now</h2>
+<input id="name" placeholder="Full Name"><input id="email" placeholder="Email">
+<select id="programme"><option>Data Analytics</option><option>Cybersecurity</option><option>AI Automation</option></select>
+<input id="qualification" placeholder="Qualification e.g. WAEC, Excel, Computer">
+<textarea id="motivation" placeholder="Motivation + spreadsheet / computer / digital skills"></textarea>
+<button onclick="apply()">Submit Application</button><p id="applyResult"></p></div>
+<div class="card"><h2>2. Ask Gemini AI 🤖</h2>
+<input id="question" placeholder="e.g. How long is Data Analytics?">
+<button onclick="askAI()">Ask Gemini</button><p id="aiAnswer"></p><small>AI drafts only. Fees always go to officer.</small></div>
+<div class="card"><h2>3. Officer Login 🔒 (JWT)</h2>
+<input id="officerEmail" value="ada@brightpath.com"><input id="officerPass" type="password" value="officer123">
+<button onclick="officerLogin()">Login & Get Token (1 hour)</button><p id="loginResult"></p><hr>
+<input id="appId" placeholder="Application ID e.g. 1"><select id="decision"><option>Approve</option><option>Reject</option><option>Request Info</option></select>
+<input id="reason" placeholder="Officer reason - required">
+<button onclick="review()">Approve / Reject with JWT</button>
+<button onclick="getSummary()">Get AI Summary (Gemini)</button>
+<p id="officerResult"></p><p id="summaryResult"></p></div>
+</div><script src="app.js"></script></body></html>
